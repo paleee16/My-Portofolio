@@ -42,7 +42,7 @@ My-Portofolio/
             ├── Executive_Summary.md
             ├── Business_Insights.md
             ├── Methodology_and_KPI_Definitions.md
-            └── CV_Project_Description.md
+            └── NusaMart_Sales_Operations_Analysis.pbix
 ```
 
 Project workbooks, Power BI files, and dashboard screenshots are maintained as project deliverables and will be added to the corresponding project folders.
